@@ -1,0 +1,6 @@
+@CachingApproaches_HostAddress = http://localhost:5071
+
+GET {{CachingApproaches_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
